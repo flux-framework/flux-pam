@@ -32,7 +32,7 @@ jobs:
     steps:
     - uses: actions/checkout@v7.0.1
     - name: Check Spelling
-      uses: crate-ci/typos@v1.52.0
+      uses: crate-ci/typos@v1.52.2
 
   ci-checks:
     runs-on: ubuntu-latest
