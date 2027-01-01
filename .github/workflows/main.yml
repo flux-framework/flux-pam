@@ -32,7 +32,7 @@ jobs:
     steps:
     - uses: actions/checkout@v7.0.1
     - name: Check Spelling
-      uses: crate-ci/typos@v1.52.2
+      uses: crate-ci/typos@v1.53.0
 
   ci-checks:
     runs-on: ubuntu-latest
@@ -106,7 +106,7 @@ jobs:
          && matrix.create_release
          && startswith(github.ref, 'refs/tags')
          && github.repository == 'flux-framework/flux-pam'
-      uses: softprops/action-gh-release@v3.0.4
+      uses: softprops/action-gh-release@v3.1.1
       with:
         tag_name: ${{ steps.tag.outputs.TAG }}
         name: flux-pam ${{ steps.tag.outputs.TAG }}
